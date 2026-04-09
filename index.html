@@ -1,81 +1,33 @@
 <!DOCTYPE html>
-<html lang="es-MX">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- Meta Tags SEO Críticos -->
-    <title>Magali Juárez | Ingeniero Civil - Especialista en Costos y Presupuestos</title>
-    <meta name="description" content="Ingeniero Civil especializada en análisis de costos, presupuestos y administración de obra. Experiencia en licitaciones y proyectos de construcción en Torreón, Coahuila.">
-    <meta name="keywords" content="ingeniero civil, análisis de costos, presupuestos de obra, administración de obra, licitaciones, Torreón, Coahuila, Optiglas, Win Perfil, Microsip">
-    
-    <!-- Open Graph / Social Media -->
-    <meta property="og:title" content="Magali Juárez | Ingeniero Civil Especialista en Costos">
-    <meta property="og:description" content="Especialista en análisis de costos, presupuestos y administración de obra con experiencia en licitaciones y control de proyectos.">
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="es_MX">
-    
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://magalijuarez-ingenieracivil.com">
-    
-    <!-- Schema.org Structured Data -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Magali Natalia Juárez Domínguez",
-        "jobTitle": "Ingeniero Civil",
-        "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Torreón",
-            "addressRegion": "Coahuila",
-            "streetAddress": "Calle segunda de caleras #90, col. cerro de la Cruz"
-        },
-        "email": "nataliajuarez71@gmail.com",
-        "telephone": "(871)2964656",
-        "alumniOf": {
-            "@type": "CollegeOrUniversity",
-            "name": "Universidad Juárez del Estado de Durango"
-        },
-        "hasOccupation": {
-            "@type": "Occupation",
-            "name": "Ingeniero Civil",
-            "skills": "Análisis de costos, Presupuestos, Administración de obra, Licitaciones, Optiglas, Win Perfil, Microsip"
-        }
-    }
-    </script>
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/48/000000/engineering.png">
-    
-    <!-- Preconnect para fuentes externas -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    
-    <!-- Fuentes y iconos -->
+    <title>Planos para Casa en Torreón | Diseños Económicos y Profesionales</title>
+    <meta name="description" content="Planos para casa en Torreón. Diseños económicos y profesionales para casas, locales y edificios. Precios desde $X pesos. Cotiza tu plano hoy mismo.">
+    <meta name="keywords" content="planos en Torreón, planos para casa, arquitectos Torreón, diseño de planos, construcción Torreón">
+    <meta name="author" content="Arquitecto Torreón">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-    
     <style>
-        :root {
-            /* Paleta de colores inspirada en MANA Arquitectura */
-            --primary-dark: #1a1a2e;      /* Azul oscuro casi negro */
-            --primary-color: #2d4059;     /* Azul oscuro */
-            --secondary-color: #ea5455;   /* Rojo coral */
-            --accent-color: #f07b3f;      /* Naranja */
-            --light-color: #f6f6f6;       /* Gris muy claro */
-            --text-color: #333333;        /* Gris oscuro para texto */
-            --text-light: #666666;        /* Gris medio */
-            --white: #ffffff;
-            --shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
-            --transition: all 0.3s ease;
-            --border-radius: 8px;
-        }
-
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+            font-family: 'Segoe UI', 'Poppins', system-ui, sans-serif;
+        }
+
+        :root {
+            --primary: #2c3e50;
+            --secondary: #e67e22;
+            --accent: #3498db;
+            --success: #27ae60;
+            --dark: #1a1a2e;
+            --light: #f8f9fa;
+            --text: #333;
+            --text-light: #666;
+            --white: #fff;
+            --shadow: 0 10px 30px rgba(0,0,0,0.1);
+            --shadow-hover: 0 20px 40px rgba(0,0,0,0.15);
         }
 
         html {
@@ -83,1258 +35,1066 @@
         }
 
         body {
-            font-family: 'Open Sans', sans-serif;
-            line-height: 1.7;
-            color: var(--text-color);
-            background-color: var(--white);
-            overflow-x: hidden;
+            background: var(--white);
+            color: var(--text);
+            line-height: 1.6;
         }
 
-        /* Tipografía */
-        h1, h2, h3, h4, h5, h6 {
-            font-family: 'Montserrat', sans-serif;
-            font-weight: 700;
-            margin-bottom: 1.5rem;
-            line-height: 1.3;
-        }
-
-        h1 {
-            font-size: 3rem;
-            font-weight: 800;
-        }
-
-        h2 {
-            font-size: 2.5rem;
-            color: var(--primary-color);
-            position: relative;
-            padding-bottom: 15px;
-        }
-
-        h2:after {
-            content: '';
-            position: absolute;
-            bottom: 0;
+        /* Header fijo */
+        .header {
+            position: fixed;
+            top: 0;
             left: 0;
-            width: 80px;
-            height: 4px;
-            background: linear-gradient(90deg, var(--secondary-color), var(--accent-color));
-            border-radius: 2px;
+            width: 100%;
+            background: var(--white);
+            box-shadow: var(--shadow);
+            z-index: 1000;
+            padding: 15px 0;
+            transition: all 0.3s ease;
         }
 
-        h3 {
-            font-size: 1.6rem;
-            color: var(--primary-color);
+        .header.scrolled {
+            padding: 10px 0;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
         }
 
-        p {
-            margin-bottom: 1.2rem;
-            font-size: 1.05rem;
-        }
-
-        /* Utilidades */
         .container {
-            width: 90%;
             max-width: 1200px;
             margin: 0 auto;
             padding: 0 20px;
         }
 
-        section {
-            padding: 100px 0;
-        }
-
-        .section-title-center {
-            text-align: center;
-            margin-bottom: 60px;
-        }
-
-        .section-title-center h2:after {
-            left: 50%;
-            transform: translateX(-50%);
-        }
-
-        .btn {
-            display: inline-block;
-            background: linear-gradient(135deg, var(--secondary-color), var(--accent-color));
-            color: white;
-            padding: 15px 35px;
-            border-radius: var(--border-radius);
-            font-weight: 600;
-            text-decoration: none;
-            transition: var(--transition);
-            border: none;
-            cursor: pointer;
-            font-size: 1.05rem;
-            font-family: 'Montserrat', sans-serif;
-            letter-spacing: 0.5px;
-            box-shadow: 0 4px 15px rgba(234, 84, 85, 0.3);
-        }
-
-        .btn:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 25px rgba(234, 84, 85, 0.4);
-        }
-
-        .btn i {
-            margin-right: 10px;
-        }
-
-        .btn-secondary {
-            background: var(--primary-color);
-            box-shadow: 0 4px 15px rgba(45, 64, 89, 0.3);
-        }
-
-        .btn-secondary:hover {
-            box-shadow: 0 8px 25px rgba(45, 64, 89, 0.4);
-        }
-
-        /* Header & Navigation */
-        header {
-            background-color: var(--white);
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-            position: fixed;
-            width: 100%;
-            top: 0;
-            z-index: 1000;
-            padding: 15px 0;
-            transition: var(--transition);
-        }
-
-        header.scrolled {
-            padding: 10px 0;
-            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
-        }
-
-        .navbar {
+        .nav {
             display: flex;
             justify-content: space-between;
             align-items: center;
+            flex-wrap: wrap;
         }
 
         .logo {
-            font-family: 'Montserrat', sans-serif;
-            font-size: 1.8rem;
-            font-weight: 800;
-            color: var(--primary-color);
-            text-decoration: none;
-            display: flex;
-            align-items: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
         }
 
         .logo span {
-            color: var(--secondary-color);
-            margin-left: 5px;
+            color: var(--secondary);
         }
 
-        .logo-icon {
-            width: 35px;
-            height: 35px;
-            background: linear-gradient(135deg, var(--secondary-color), var(--accent-color));
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-weight: 700;
-            margin-right: 10px;
-        }
-
-        /* Navegación */
         .nav-links {
             display: flex;
+            gap: 30px;
             list-style: none;
-        }
-
-        .nav-links li {
-            margin-left: 35px;
         }
 
         .nav-links a {
             text-decoration: none;
-            color: var(--primary-color);
-            font-weight: 600;
-            font-size: 1rem;
-            transition: var(--transition);
-            position: relative;
-            padding: 5px 0;
-        }
-
-        .nav-links a:after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 0;
-            height: 2px;
-            background-color: var(--secondary-color);
-            transition: var(--transition);
+            color: var(--text);
+            font-weight: 500;
+            transition: color 0.3s ease;
         }
 
         .nav-links a:hover {
-            color: var(--secondary-color);
+            color: var(--secondary);
         }
 
-        .nav-links a:hover:after {
-            width: 100%;
+        .btn-wa {
+            background: #25D366;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 30px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
         }
 
-        .mobile-menu-btn {
-            display: none;
-            background: none;
-            border: none;
-            font-size: 1.5rem;
-            color: var(--primary-color);
-            cursor: pointer;
-            z-index: 1001;
+        .btn-wa:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(37,211,102,0.3);
         }
 
-        /* Hero Section */
+        /* Botón flotante de WhatsApp */
+        .float-wa {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 30px;
+            text-decoration: none;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .float-wa:hover {
+            transform: scale(1.1);
+        }
+
+        /* Sección Hero */
         .hero {
-            padding-top: 180px;
-            padding-bottom: 120px;
-            background: linear-gradient(135deg, rgba(26, 26, 46, 0.95), rgba(45, 64, 89, 0.9)), url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-            color: var(--white);
-            text-align: center;
+            padding: 150px 0 80px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--dark) 100%);
+            color: white;
             position: relative;
             overflow: hidden;
         }
 
-        .hero:before {
+        .hero::before {
             content: '';
             position: absolute;
             top: 0;
-            right: 0;
-            width: 300px;
-            height: 300px;
-            background: linear-gradient(135deg, rgba(234, 84, 85, 0.2), rgba(240, 123, 63, 0.2));
-            border-radius: 50%;
-            transform: translate(100px, -100px);
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" opacity="0.05"><path d="M20 20 L30 20 L25 30 Z" fill="white"/></svg>');
+            pointer-events: none;
         }
 
-        .hero:after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 200px;
-            height: 200px;
-            background: linear-gradient(135deg, rgba(234, 84, 85, 0.15), rgba(240, 123, 63, 0.15));
-            border-radius: 50%;
-            transform: translate(-80px, 80px);
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
         }
 
         .hero h1 {
-            color: var(--white);
-            margin-bottom: 15px;
-            position: relative;
-            z-index: 1;
+            font-size: 3rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
         }
 
-        .hero-subtitle {
-            font-size: 1.4rem;
-            margin-bottom: 30px;
-            color: rgba(255, 255, 255, 0.9);
-            font-weight: 400;
-            position: relative;
-            z-index: 1;
+        .hero h1 span {
+            color: var(--secondary);
         }
 
         .hero p {
-            max-width: 800px;
-            margin: 0 auto 40px;
-            font-size: 1.1rem;
-            color: rgba(255, 255, 255, 0.85);
-            position: relative;
-            z-index: 1;
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
         }
 
-        .hero-contact {
+        .hero-buttons {
             display: flex;
-            justify-content: center;
+            gap: 20px;
             flex-wrap: wrap;
-            margin-top: 40px;
-            position: relative;
-            z-index: 1;
         }
 
-        .contact-item {
-            display: flex;
+        .btn {
+            padding: 15px 30px;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-flex;
             align-items: center;
-            margin: 15px 25px;
-            background: rgba(255, 255, 255, 0.1);
-            padding: 15px 25px;
-            border-radius: var(--border-radius);
-            backdrop-filter: blur(10px);
-            transition: var(--transition);
+            gap: 10px;
         }
 
-        .contact-item:hover {
-            background: rgba(255, 255, 255, 0.15);
-            transform: translateY(-5px);
+        .btn-primary {
+            background: var(--secondary);
+            color: white;
         }
 
-        .contact-item i {
-            margin-right: 12px;
-            color: var(--accent-color);
-            font-size: 1.3rem;
+        .btn-primary:hover {
+            background: #d35400;
+            transform: translateY(-3px);
         }
 
-        /* Sección de Servicios (inspirada en MANA) */
-        .services-section {
-            background-color: var(--light-color);
-            padding: 100px 0;
+        .btn-outline {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
         }
 
-        .services-header {
+        .btn-outline:hover {
+            background: white;
+            color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .hero-image {
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 20px;
             text-align: center;
-            margin-bottom: 70px;
         }
 
-        .services-header h2 {
-            color: var(--primary-color);
-            margin-bottom: 20px;
+        .hero-image i {
+            font-size: 150px;
+            color: var(--secondary);
         }
 
-        .services-container {
+        /* Secciones generales */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .section-title p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Tipos de planos */
+        .plans-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 30px;
         }
 
-        .service-card {
-            background-color: var(--white);
-            border-radius: var(--border-radius);
-            padding: 40px 30px;
-            box-shadow: var(--shadow);
-            transition: var(--transition);
+        .plan-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
             text-align: center;
-            border-top: 5px solid var(--secondary-color);
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+            border: 1px solid #eee;
         }
 
-        .service-card:hover {
-            transform: translateY(-15px);
-            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+        .plan-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
         }
 
-        .service-icon {
-            width: 80px;
-            height: 80px;
-            background: linear-gradient(135deg, var(--secondary-color), var(--accent-color));
+        .plan-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--secondary);
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            margin: 0 auto 25px;
+            margin: 0 auto 20px;
             color: white;
-            font-size: 1.8rem;
+            font-size: 30px;
         }
 
-        .service-card h3 {
+        .plan-card h3 {
+            font-size: 1.3rem;
             margin-bottom: 15px;
-            color: var(--primary-color);
+            color: var(--primary);
         }
 
-        .service-card p {
+        .plan-card p {
             color: var(--text-light);
-            font-size: 1rem;
         }
 
-        .project-types {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            margin-top: 60px;
-            gap: 20px;
-        }
-
-        .project-type {
-            background-color: var(--white);
-            padding: 15px 30px;
-            border-radius: 50px;
-            font-weight: 600;
-            color: var(--primary-color);
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
-            display: flex;
-            align-items: center;
-        }
-
-        .project-type i {
-            color: var(--secondary-color);
-            margin-right: 10px;
-            font-size: 1.2rem;
-        }
-
-        /* About Section */
-        .about-content {
-            display: flex;
-            align-items: center;
-            gap: 60px;
-        }
-
-        .about-text {
-            flex: 1;
-        }
-
-        .about-image {
-            flex: 1;
-            text-align: center;
-        }
-
-        .profile-img {
-            width: 100%;
-            max-width: 450px;
-            border-radius: var(--border-radius);
-            box-shadow: var(--shadow);
-        }
-
-        /* Skills */
-        .skills-container {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 15px;
-            margin-top: 20px;
-        }
-
-        .skill-item {
-            background-color: var(--light-color);
-            padding: 12px 25px;
-            border-radius: 50px;
-            font-weight: 600;
-            color: var(--primary-color);
-            border: 2px solid transparent;
-            transition: var(--transition);
-        }
-
-        .skill-item.highlight {
-            background: linear-gradient(135deg, var(--secondary-color), var(--accent-color));
-            color: white;
-            border-color: var(--secondary-color);
-        }
-
-        .skill-item:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-        }
-
-        /* Education & Experience */
-        .education-courses {
-            background-color: var(--light-color);
-        }
-
-        .cards-container {
+        /* Precios */
+        .pricing-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 30px;
         }
 
-        .card {
-            background-color: var(--white);
-            border-radius: var(--border-radius);
-            padding: 40px 30px;
+        .pricing-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
             box-shadow: var(--shadow);
-            transition: var(--transition);
-            border-top: 5px solid var(--accent-color);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
         }
 
-        .card:hover {
+        .pricing-card.featured {
+            border-color: var(--secondary);
+            transform: scale(1.02);
+        }
+
+        .pricing-card:hover {
             transform: translateY(-10px);
-            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
         }
 
-        .card i {
-            font-size: 2.5rem;
-            color: var(--accent-color);
-            margin-bottom: 25px;
+        .pricing-card.featured:hover {
+            transform: scale(1.02) translateY(-10px);
         }
 
-        .card h3 {
+        .price {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--secondary);
+            margin: 20px 0;
+        }
+
+        .price span {
+            font-size: 1rem;
+            color: var(--text-light);
+        }
+
+        .pricing-features {
+            list-style: none;
+            margin: 20px 0;
+        }
+
+        .pricing-features li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .btn-price {
+            background: var(--primary);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-price:hover {
+            background: var(--secondary);
+        }
+
+        /* Portafolio */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .portfolio-item {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+        }
+
+        .portfolio-item:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .portfolio-image {
+            height: 200px;
+            background: linear-gradient(135deg, var(--primary), var(--dark));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 60px;
+        }
+
+        .portfolio-info {
+            padding: 20px;
+        }
+
+        .portfolio-info h3 {
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+
+        /* Proceso */
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+
+        .process-step {
+            position: relative;
+        }
+
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: var(--secondary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: white;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .process-step h3 {
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+
+        /* FAQ */
+        .faq-grid {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: white;
+            border-radius: 15px;
+            margin-bottom: 15px;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--primary);
+        }
+
+        .faq-question i {
+            transition: transform 0.3s ease;
+        }
+
+        .faq-question.active i {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            color: var(--text-light);
+        }
+
+        .faq-answer.show {
+            padding: 0 20px 20px;
+            max-height: 300px;
+        }
+
+        /* Testimonios */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+
+        .testimonial-avatar {
+            width: 80px;
+            height: 80px;
+            background: var(--secondary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: white;
+            font-size: 40px;
+        }
+
+        .testimonial-text {
+            font-style: italic;
             margin-bottom: 20px;
         }
 
-        .card ul {
-            list-style-position: outside;
-            margin-left: 20px;
-        }
-
-        .card li {
-            margin-bottom: 10px;
-            color: var(--text-light);
-            padding-left: 10px;
-        }
-
-        /* Experience */
-        .experience-item {
-            background-color: var(--white);
-            border-radius: var(--border-radius);
-            padding: 40px 35px;
-            margin-bottom: 30px;
-            box-shadow: var(--shadow);
-            border-left: 5px solid var(--secondary-color);
-            transition: var(--transition);
-        }
-
-        .experience-item:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
-        }
-
-        .exp-header {
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            margin-bottom: 25px;
-            align-items: flex-start;
-        }
-
-        .exp-company {
-            color: var(--accent-color);
+        .testimonial-name {
             font-weight: 700;
-            font-size: 1.1rem;
+            color: var(--primary);
         }
 
-        .exp-date {
-            background-color: var(--light-color);
-            padding: 8px 20px;
-            border-radius: 50px;
-            font-weight: 600;
-            color: var(--primary-color);
+        /* Sección educativa */
+        .education-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
         }
 
-        .exp-responsibilities {
-            list-style-type: none;
+        .education-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
         }
 
-        .exp-responsibilities li {
-            margin-bottom: 12px;
-            padding-left: 30px;
-            position: relative;
-            color: var(--text-color);
+        .education-card:hover {
+            transform: translateY(-5px);
         }
 
-        .exp-responsibilities li:before {
-            content: '✓';
-            position: absolute;
-            left: 0;
-            color: var(--secondary-color);
-            font-weight: bold;
-            font-size: 1.1rem;
+        .education-card i {
+            font-size: 40px;
+            color: var(--secondary);
+            margin-bottom: 15px;
+        }
+
+        .education-card h3 {
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+
+        /* CTA final */
+        .cta-final {
+            background: linear-gradient(135deg, var(--primary), var(--dark));
+            color: white;
+            text-align: center;
+        }
+
+        .cta-final h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .cta-final p {
+            margin-bottom: 30px;
+            font-size: 1.2rem;
         }
 
         /* Footer */
         footer {
-            background-color: var(--primary-dark);
-            color: var(--white);
-            padding: 80px 0 40px;
+            background: var(--dark);
+            color: white;
+            padding: 50px 0 30px;
         }
 
         .footer-content {
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            margin-bottom: 50px;
-        }
-
-        .footer-col {
-            flex: 1;
-            min-width: 250px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
             margin-bottom: 40px;
-            padding-right: 30px;
         }
 
         .footer-col h3 {
-            color: var(--white);
-            margin-bottom: 25px;
+            margin-bottom: 20px;
+            color: var(--secondary);
         }
 
-        .footer-col p {
-            color: rgba(255, 255, 255, 0.8);
-            line-height: 1.8;
-        }
-
-        .social-links {
-            display: flex;
-            margin-top: 25px;
-        }
-
-        .social-links a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 45px;
-            height: 45px;
-            background-color: rgba(255, 255, 255, 0.1);
-            border-radius: 50%;
-            margin-right: 15px;
-            color: white;
-            transition: var(--transition);
-            font-size: 1.1rem;
-        }
-
-        .social-links a:hover {
-            background-color: var(--secondary-color);
-            transform: translateY(-5px);
-        }
-
-        .contact-info {
-            margin-top: 20px;
-        }
-
-        .contact-info p {
-            margin-bottom: 15px;
-            display: flex;
-            align-items: center;
-        }
-
-        .contact-info i {
-            margin-right: 15px;
-            color: var(--accent-color);
-            font-size: 1.2rem;
-            width: 25px;
-        }
-
-        .services-list {
+        .footer-col ul {
             list-style: none;
         }
 
-        .services-list li {
-            margin-bottom: 12px;
-            color: rgba(255, 255, 255, 0.8);
-            padding-left: 25px;
-            position: relative;
+        .footer-col li {
+            margin-bottom: 10px;
         }
 
-        .services-list li:before {
-            content: '►';
-            position: absolute;
-            left: 0;
-            color: var(--accent-color);
-            font-size: 0.9rem;
+        .footer-col a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-col a:hover {
+            color: var(--secondary);
         }
 
         .copyright {
             text-align: center;
-            padding-top: 40px;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-            color: rgba(255, 255, 255, 0.6);
-            font-size: 0.95rem;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: rgba(255,255,255,0.6);
         }
 
-        /* WhatsApp Float Button */
-        .whatsapp-float {
-            position: fixed;
-            width: 65px;
-            height: 65px;
-            bottom: 40px;
-            right: 40px;
-            background: linear-gradient(135deg, #25d366, #128C7E);
-            color: white;
-            border-radius: 50%;
-            text-align: center;
-            font-size: 32px;
-            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.3);
-            z-index: 100;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: var(--transition);
-            text-decoration: none;
-        }
-
-        .whatsapp-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
-        }
-
-        /* Tagline */
-        .tagline {
-            text-align: center;
-            font-size: 1.4rem;
-            font-weight: 300;
-            color: var(--primary-color);
-            margin-top: 30px;
-            font-style: italic;
-            padding: 20px;
-            background-color: rgba(234, 84, 85, 0.05);
-            border-radius: var(--border-radius);
-            border-left: 4px solid var(--accent-color);
-        }
-
-        /* Responsive Design */
-        @media (max-width: 1100px) {
-            h1 {
-                font-size: 2.5rem;
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
             }
-            
-            h2 {
-                font-size: 2.2rem;
+
+            .hero-buttons {
+                justify-content: center;
             }
-            
-            .about-content {
-                flex-direction: column;
-            }
-            
-            .about-image {
-                order: -1;
-                margin-bottom: 40px;
+
+            .nav-links {
+                display: none;
             }
         }
 
         @media (max-width: 768px) {
-            .mobile-menu-btn {
-                display: block;
+            .hero h1 {
+                font-size: 2rem;
             }
-            
-            .nav-links {
-                position: fixed;
-                top: 0;
-                right: -100%;
-                background-color: var(--primary-dark);
-                width: 280px;
-                height: 100vh;
-                flex-direction: column;
-                align-items: flex-start;
-                padding: 100px 40px 40px;
-                box-shadow: -5px 0 20px rgba(0, 0, 0, 0.1);
-                transition: var(--transition);
-                z-index: 999;
+
+            .section-title h2 {
+                font-size: 2rem;
             }
-            
-            .nav-links.active {
-                right: 0;
-            }
-            
-            .nav-links li {
-                margin: 0 0 25px 0;
-                width: 100%;
-            }
-            
-            .nav-links a {
-                color: rgba(255, 255, 255, 0.9);
-                font-size: 1.1rem;
-                display: block;
-                padding: 10px 0;
-            }
-            
-            .nav-links a:hover {
-                color: var(--accent-color);
-            }
-            
-            .hero {
-                padding-top: 150px;
-                padding-bottom: 100px;
-            }
-            
-            .exp-header {
-                flex-direction: column;
-            }
-            
-            .exp-date {
-                align-self: flex-start;
-                margin-top: 15px;
-            }
-            
-            .whatsapp-float {
-                width: 55px;
-                height: 55px;
-                bottom: 30px;
-                right: 30px;
-                font-size: 28px;
-            }
-            
-            .contact-item {
-                margin: 10px 0;
-                width: 100%;
-                justify-content: center;
+
+            .pricing-card.featured {
+                transform: none;
             }
         }
 
-        @media (max-width: 576px) {
-            section {
-                padding: 70px 0;
+        /* Animaciones */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
             }
-            
-            .services-section {
-                padding: 70px 0;
+            to {
+                opacity: 1;
+                transform: translateY(0);
             }
-            
-            h1 {
-                font-size: 2.2rem;
-            }
-            
-            h2 {
-                font-size: 1.8rem;
-            }
-            
-            .hero-contact {
-                flex-direction: column;
-            }
-            
-            .whatsapp-float {
-                width: 50px;
-                height: 50px;
-                bottom: 20px;
-                right: 20px;
-                font-size: 24px;
-            }
-            
-            .project-type {
-                width: 100%;
-                justify-content: center;
-            }
+        }
+
+        .fade-in {
+            animation: fadeInUp 0.6s ease forwards;
         }
     </style>
 </head>
-<body itemscope itemtype="https://schema.org/Person">
-    <!-- Microdata oculto para crawlers -->
-    <div class="h-card" itemprop="name">Magali Natalia Juárez Domínguez</div>
-    <div class="h-card" itemprop="jobTitle">Ingeniero Civil</div>
-    
-    <!-- Header & Navigation -->
-    <header id="header">
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
         <div class="container">
-            <nav class="navbar">
-                <a href="/" class="logo" aria-label="Inicio - Magali Juárez">
-                    <div class="logo-icon">MJ</div>
-                    Magali<span>Juárez</span>
-                </a>
-                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menú móvil" aria-expanded="false">
-                    <i class="fas fa-bars"></i>
-                </button>
-                <ul class="nav-links" id="navLinks" role="menubar">
-                    <li role="none"><a href="#inicio" role="menuitem">Inicio</a></li>
-                    <li role="none"><a href="#servicios" role="menuitem">Servicios</a></li>
-                    <li role="none"><a href="#sobre-mi" role="menuitem">Sobre Mí</a></li>
-                    <li role="none"><a href="#experiencia" role="menuitem">Experiencia</a></li>
-                    <li role="none"><a href="#contacto" role="menuitem">Contacto</a></li>
+            <div class="nav">
+                <div class="logo">Plano<span>Pro</span></div>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#tipos">Tipos</a></li>
+                    <li><a href="#precios">Precios</a></li>
+                    <li><a href="#portafolio">Portafolio</a></li>
+                    <li><a href="#proceso">Proceso</a></li>
+                    <li><a href="#faq">FAQ</a></li>
                 </ul>
-            </nav>
+                <a href="https://wa.me/5218712345678" class="btn-wa">
+                    <i class="fab fa-whatsapp"></i> Cotizar
+                </a>
+            </div>
         </div>
     </header>
 
-    <!-- Hero Section -->
+    <!-- Botón flotante WhatsApp -->
+    <a href="https://wa.me/5218712345678" class="float-wa" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- 1. Hero / Encabezado -->
     <section class="hero" id="inicio">
         <div class="container">
-            <h1 itemprop="name">Magali Natalia Juárez Domínguez</h1>
-            <p class="hero-subtitle" itemprop="jobTitle">INGENIERO CIVIL | Especialista en Costos y Presupuestos</p>
-            <p>Transformo ideas en proyectos constructivos reales con análisis precisos de costos, presupuestos optimizados y administración eficiente de obra. Con experiencia en licitaciones y proyectos de construcción en la Comarca Lagunera.</p>
-            
-            <a href="#contacto" class="btn" aria-label="Contactar a Magali Juárez">
-                <i class="fas fa-paper-plane"></i>Solicitar Presupuesto
-            </a>
-            
-            <div class="hero-contact">
-                <div class="contact-item" itemprop="email">
-                    <i class="fas fa-envelope"></i>
-                    <span>nataliajuarez71@gmail.com</span>
+            <div class="hero-content">
+                <div class="hero-text fade-in">
+                    <h1>Planos para casa en <span>Torreón</span><br>Diseños económicos y profesionales</h1>
+                    <p>Más de 10 años de experiencia diseñando planos para casas, departamentos y locales comerciales en Torreón, Gómez Palacio y Lerdo. Precios accesibles y entregas rápidas.</p>
+                    <div class="hero-buttons">
+                        <a href="https://wa.me/5218712345678" class="btn btn-primary">
+                            <i class="fab fa-whatsapp"></i> Cotizar ahora
+                        </a>
+                        <a href="#portafolio" class="btn btn-outline">
+                            <i class="fas fa-images"></i> Ver ejemplos
+                        </a>
+                    </div>
                 </div>
-                <div class="contact-item" itemprop="telephone">
-                    <i class="fas fa-phone"></i>
-                    <span>871 296 4656 | 871 118 7807</span>
-                </div>
-                <div class="contact-item" itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-                    <i class="fas fa-map-marker-alt"></i>
-                    <span>Torreón, Coahuila</span>
+                <div class="hero-image fade-in">
+                    <i class="fas fa-drafting-compass"></i>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Servicios Section (inspirada en MANA) -->
-    <section class="services-section" id="servicios">
+    <!-- 2. Tipos de planos -->
+    <section id="tipos">
         <div class="container">
-            <div class="services-header">
-                <h2>Nuestros Servicios</h2>
-                <p>Servicios profesionales de ingeniería civil especializados en análisis de costos y administración de proyectos</p>
+            <div class="section-title">
+                <h2>🏠 Tipos de planos que ofrecemos</h2>
+                <p>Soluciones personalizadas para cada necesidad en Torreón y la Comarca Lagunera</p>
             </div>
-            
-            <div class="services-container">
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-calculator"></i>
-                    </div>
-                    <h3>Análisis de Costos</h3>
-                    <p>Evaluación detallada de costos de construcción, precios unitarios y cubicaciones precisas para optimizar su presupuesto.</p>
+            <div class="plans-grid">
+                <div class="plan-card">
+                    <div class="plan-icon"><i class="fas fa-home"></i></div>
+                    <h3>Casas económicas</h3>
+                    <p>Diseños funcionales a bajo costo, ideales para primer vivienda</p>
                 </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-file-invoice-dollar"></i>
-                    </div>
-                    <h3>Presupuestos</h3>
-                    <p>Elaboración de presupuestos detallados para proyectos de construcción, incluyendo materiales, mano de obra y equipos.</p>
+                <div class="plan-card">
+                    <div class="plan-icon"><i class="fas fa-building"></i></div>
+                    <h3>Casas modernas</h3>
+                    <p>Estilo contemporáneo con espacios abiertos y gran iluminación</p>
                 </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-project-diagram"></i>
-                    </div>
-                    <h3>Administración de Obra</h3>
-                    <p>Gestión integral de proyectos de construcción, supervisión de personal, control de avances y calidad de obra.</p>
+                <div class="plan-card">
+                    <div class="plan-icon"><i class="fas fa-layer-group"></i></div>
+                    <h3>1 piso / 2 pisos</h3>
+                    <p>Diseños en una o dos plantas según tus necesidades</p>
                 </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-gavel"></i>
-                    </div>
-                    <h3>Licitaciones</h3>
-                    <p>Asesoría y participación en procesos de licitación pública y privada para proyectos de construcción.</p>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-clipboard-check"></i>
-                    </div>
-                    <h3>Control de Proyectos</h3>
-                    <p>Seguimiento y control de cronogramas, recursos y avances para garantizar la ejecución eficiente del proyecto.</p>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-drafting-compass"></i>
-                    </div>
-                    <h3>Planos y Documentación</h3>
-                    <p>Revisión y elaboración de planos, documentación técnica y bitácoras de obra para un control integral.</p>
-                </div>
-            </div>
-            
-            <div class="tagline">
-                "Convertimos ideas en espacios reales"
-            </div>
-            
-            <div class="project-types">
-                <div class="project-type">
-                    <i class="fas fa-home"></i>
-                    <span>Viviendas</span>
-                </div>
-                <div class="project-type">
-                    <i class="fas fa-store"></i>
-                    <span>Comercios</span>
-                </div>
-                <div class="project-type">
-                    <i class="fas fa-building"></i>
-                    <span>Oficinas</span>
-                </div>
-                <div class="project-type">
-                    <i class="fas fa-industry"></i>
-                    <span>Proyectos Industriales</span>
+                <div class="plan-card">
+                    <div class="plan-icon"><i class="fas fa-store"></i></div>
+                    <h3>Locales comerciales</h3>
+                    <p>Planos para negocios, oficinas y comercios</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- About Section -->
-    <section id="sobre-mi">
+    <!-- 3. Precios -->
+    <section id="precios" style="background: var(--light);">
         <div class="container">
-            <div class="section-title-center">
-                <h2>ACERCA DE MÍ</h2>
+            <div class="section-title">
+                <h2>💸 Paquetes y precios</h2>
+                <p>Diseños accesibles para todos los presupuestos en Torreón</p>
             </div>
-            <div class="about-content">
-                <div class="about-image">
-                    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=687&q=80" 
-                         alt="Ingeniero Civil Magali Juárez especialista en costos y presupuestos" 
-                         class="profile-img lazy-load"
-                         loading="lazy">
-                </div>
-                <div class="about-text">
-                    <p>Soy una <strong>ingeniero civil</strong> apasionada con mi carrera, con 26 años de edad y nacionalidad mexicana. Me caracterizo por mi capacidad para aprender nuevas tareas de forma rápida y por dominar las relaciones interpersonales con clientes y colegas.</p>
-                    <p>Mi experiencia profesional se ha enfocado en el <strong>análisis de costos</strong>, <strong>presupuestos</strong> y <strong>administración de obra</strong>, áreas en las que he desarrollado habilidades técnicas y de gestión que aportan valor a los proyectos de construcción.</p>
-                    <p>Busco continuamente oportunidades para aplicar mis conocimientos en estimaciones, licitaciones y control de obras, contribuyendo al éxito de proyectos con enfoque en eficiencia y calidad.</p>
-                    
-                    <h3>Especialidades Principales</h3>
-                    <div class="skills-container">
-                        <div class="skill-item highlight">Análisis de Costos</div>
-                        <div class="skill-item highlight">Presupuestos de Obra</div>
-                        <div class="skill-item highlight">Administración de Obra</div>
-                        <div class="skill-item">Licitaciones Públicas</div>
-                        <div class="skill-item">Manejo de Personal</div>
-                        <div class="skill-item">Control de Proyectos</div>
-                        <div class="skill-item">Software Especializado</div>
-                    </div>
-                    
-                    <a href="#experiencia" class="btn btn-secondary" style="margin-top: 30px;">
-                        <i class="fas fa-briefcase"></i>Ver Experiencia
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Education & Courses Section -->
-    <section class="education-courses" id="educacion">
-        <div class="container">
-            <div class="section-title-center">
-                <h2>FORMACIÓN ACADÉMICA</h2>
-            </div>
-            
-            <div class="cards-container">
-                <div class="card">
-                    <i class="fas fa-graduation-cap"></i>
-                    <h3>EDUCACIÓN</h3>
-                    <ul>
-                        <li><strong>Ingeniero Civil</strong> - Universidad Juárez del Estado de Durango, 2021. Titulación mediante Medalla al Mérito Académico Benito Juárez.</li>
-                        <li><strong>Capacitación para el Trabajo en Informática</strong> - Preparatoria Jaime Torres Bodet, 2017</li>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Básico</h3>
+                    <div class="price">$2,500<span> MXN</span></div>
+                    <ul class="pricing-features">
+                        <li>✔ Planta arquitectónica</li>
+                        <li>✔ Cortes y fachadas</li>
+                        <li>✔ Planos en PDF</li>
+                        <li>✖ Renders 3D</li>
+                        <li>✖ Planos estructurales</li>
                     </ul>
+                    <a href="https://wa.me/5218712345678" class="btn-price">Cotizar</a>
                 </div>
-                
-                <div class="card">
-                    <i class="fas fa-certificate"></i>
-                    <h3>CURSOS EXTRAS</h3>
-                    <ul>
-                        <li>Colaboración en investigación sustentable, 2021, Universidad Juárez del Estado de Durango.</li>
-                        <li>Curso de lengua italiana, 2020, Escuela de Lenguas Ext. Gómez Palacio.</li>
-                        <li>Curso de inglés, 2019, Escuela de Lenguas Ext. Gómez Palacio.</li>
-                        <li>Curso de Análisis de Precios unitarios, 2024.</li>
+                <div class="pricing-card featured">
+                    <h3>Completo</h3>
+                    <div class="price">$5,500<span> MXN</span></div>
+                    <ul class="pricing-features">
+                        <li>✔ Planta arquitectónica</li>
+                        <li>✔ Cortes y fachadas</li>
+                        <li>✔ Planos en PDF + DWG</li>
+                        <li>✔ Renders 3D básicos</li>
+                        <li>✔ Planos estructurales</li>
                     </ul>
+                    <a href="https://wa.me/5218712345678" class="btn-price">Cotizar</a>
                 </div>
-                
-                <div class="card">
-                    <i class="fas fa-tools"></i>
-                    <h3>HERRAMIENTAS Y SOFTWARE</h3>
-                    <ul>
-                        <li>Optiglas - Análisis de estructuras</li>
-                        <li>Win Perfil - Cálculo de perfiles</li>
-                        <li>Microsip - Gestión y contabilidad</li>
-                        <li>Microsoft Office Suite</li>
-                        <li>Dibujo Técnico</li>
+                <div class="pricing-card">
+                    <h3>Premium</h3>
+                    <div class="price">$8,500<span> MXN</span></div>
+                    <ul class="pricing-features">
+                        <li>✔ Todo el paquete completo</li>
+                        <li>✔ Renders 4K profesionales</li>
+                        <li>✔ Planos de instalaciones</li>
+                        <li>✔ Asesoría en construcción</li>
+                        <li>✔ Visita a terreno incluida</li>
                     </ul>
+                    <a href="https://wa.me/5218712345678" class="btn-price">Cotizar</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Experience Section -->
-    <section id="experiencia">
+    <!-- 4. Portafolio / Ejemplos -->
+    <section id="portafolio">
         <div class="container">
-            <div class="section-title-center">
-                <h2>EXPERIENCIA PROFESIONAL</h2>
+            <div class="section-title">
+                <h2>🖼️ Nuestros trabajos en Torreón</h2>
+                <p>Mira ejemplos reales de planos y renders que hemos diseñado</p>
             </div>
-            
-            <div class="experience-item" itemscope itemtype="https://schema.org/Person">
-                <div class="exp-header">
-                    <div>
-                        <h3>Analista de costos y presupuestos</h3>
-                        <p class="exp-company" itemprop="worksFor">Cristales y Aluminios de la Laguna CRALA</p>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <i class="fas fa-home"></i>
                     </div>
-                    <div class="exp-date">Marzo 2025 - Actualidad</div>
-                </div>
-                <ul class="exp-responsibilities">
-                    <li>Elaboración de precios unitarios para proyectos de construcción.</li>
-                    <li>Elaboración de generadores para estimaciones de obra semanales.</li>
-                    <li>Manejo de programas especializados: Optiglas, Win perfil y Microsip.</li>
-                    <li>Cálculo de volúmenes de obra y cubicaciones.</li>
-                    <li>Participación en concursos de licitación pública y privada.</li>
-                </ul>
-            </div>
-            
-            <div class="experience-item">
-                <div class="exp-header">
-                    <div>
-                        <h3>Administrativo de obra</h3>
-                        <p class="exp-company">Mantenimiento Integral y Servicios Especializados S.A. de C.V.</p>
+                    <div class="portfolio-info">
+                        <h3>Casa Residencial - Torreón</h3>
+                        <p>Diseño moderno de 2 pisos en Fraccionamiento Los Viñedos</p>
                     </div>
-                    <div class="exp-date">Septiembre 2023 - Febrero 2025</div>
                 </div>
-                <ul class="exp-responsibilities">
-                    <li>Elaboración de generadores y volúmenes de obra.</li>
-                    <li>Estimaciones de precios unitarios para control de costos.</li>
-                    <li>Manejo de personal, supervisión de obra y requisición de materiales.</li>
-                    <li>Documentación de obra y elaboración de bitácora.</li>
-                    <li>Cierre administrativo con clientes.</li>
-                    <li>Licitación y concursos de asignación de obra.</li>
-                </ul>
-            </div>
-            
-            <div class="experience-item">
-                <div class="exp-header">
-                    <div>
-                        <h3>Auxiliar de construcción</h3>
-                        <p class="exp-company">ETEL comunicaciones S.A. de C.V.</p>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <i class="fas fa-building"></i>
                     </div>
-                    <div class="exp-date">Mayo 2022 - Agosto 2023</div>
+                    <div class="portfolio-info">
+                        <h3>Departamento - Gómez Palacio</h3>
+                        <p>Diseño funcional de 85m² para pareja joven</p>
+                    </div>
                 </div>
-                <ul class="exp-responsibilities">
-                    <li>Elaboración de planos base para infraestructura de telecomunicaciones.</li>
-                    <li>Verificación de volumetrías de obra.</li>
-                    <li>Cuantificación de materiales para control de almacén.</li>
-                    <li>Control de evidencias de avance de obra para pago a contratistas.</li>
-                    <li>Archivo y verificación de documentos para proceso de facturación.</li>
-                </ul>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Local Comercial - Lerdo</h3>
+                        <p>Planos para cafetería con área de terraza</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer & Contact -->
-    <footer id="contacto">
+    <!-- 5. Enfoque local -->
+    <section style="background: var(--light);">
+        <div class="container">
+            <div class="section-title">
+                <h2>📍 Enfoque local</h2>
+                <p>Especialistas en diseño de planos para toda la Comarca Lagunera</p>
+            </div>
+            <div class="plans-grid">
+                <div class="plan-card">
+                    <div class="plan-icon"><i class="fas fa-city"></i></div>
+                    <h3>Torreón</h3>
+                    <p>Diseños para todos los fraccionamientos y zonas de la ciudad</p>
+                </div>
+                <div class="plan-card">
+                    <div class="plan-icon"><i class="fas fa-tree"></i></div>
+                    <h3>Gómez Palacio</h3>
+                    <p>Planos adaptados a las necesidades del municipio</p>
+                </div>
+                <div class="plan-card">
+                    <div class="plan-icon"><i class="fas fa-water"></i></div>
+                    <h3>Lerdo</h3>
+                    <p>Diseños para vivienda y comercio en Lerdo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Proceso de trabajo -->
+    <section id="proceso">
+        <div class="container">
+            <div class="section-title">
+                <h2>🧱 ¿Cómo trabajamos?</h2>
+                <p>Un proceso simple y transparente para tus planos</p>
+            </div>
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Contacto</h3>
+                    <p>Nos escribes por WhatsApp o llamada, cuéntanos tu idea</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Medición</h3>
+                    <p>Tomamos medidas del terreno o revisamos tus necesidades</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>Diseño</h3>
+                    <p>Creamos el plano conceptual y lo ajustamos a tu gusto</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h3>Entrega</h3>
+                    <p>Recibes tus planos en PDF, DWG y renders 3D</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Preguntas frecuentes (FAQ) -->
+    <section id="faq" style="background: var(--light);">
+        <div class="container">
+            <div class="section-title">
+                <h2>❓ Preguntas frecuentes</h2>
+                <p>Resolvemos tus dudas sobre planos en Torreón</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        ¿Cuánto cuesta un plano en Torreón?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Los precios van desde $2,500 MXN para planos básicos hasta $8,500 MXN para paquetes premium. Todo depende de la complejidad del proyecto.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        ¿Cuánto tardan en entregar los planos?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        El tiempo de entrega es de 5 a 15 días hábiles, dependiendo de la complejidad y las revisiones necesarias.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        ¿Necesito contratar un arquitecto aparte?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        No, nosotros diseñamos los planos completos y puedes llevarlos directamente con tu constructor o maistro de obra.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        ¿Sirven los planos para tramitar permisos?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Sí, todos nuestros planos cumplen con los requisitos municipales de Torreón, Gómez Palacio y Lerdo.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. CTA (llamadas a la acción) -->
+    <section class="cta-final">
+        <div class="container">
+            <h2>¿Listo para empezar tu proyecto?</h2>
+            <p>Cotiza tu plano hoy mismo y obtén un descuento especial por contacto vía web</p>
+            <div class="hero-buttons" style="justify-content: center;">
+                <a href="https://wa.me/5218712345678" class="btn btn-primary">
+                    <i class="fab fa-whatsapp"></i> Cotizar por WhatsApp
+                </a>
+                <a href="#tipos" class="btn btn-outline">
+                    <i class="fas fa-arrow-down"></i> Ver más planos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Sección educativa -->
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h2>🧠 Tips de construcción</h2>
+                <p>Aprende más sobre planos y construcción en Torreón</p>
+            </div>
+            <div class="education-grid">
+                <div class="education-card">
+                    <i class="fas fa-ruler-combined"></i>
+                    <h3>Cómo hacer planos</h3>
+                    <p>Guía básica para entender el proceso de diseño de planos arquitectónicos</p>
+                </div>
+                <div class="education-card">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <h3>Errores al construir</h3>
+                    <p>Los 5 errores más comunes al construir sin planos profesionales</p>
+                </div>
+                <div class="education-card">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Tips para casas pequeñas</h3>
+                    <p>Ideas para maximizar el espacio en casas de menos de 100m²</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Testimonios -->
+    <section style="background: var(--light);">
+        <div class="container">
+            <div class="section-title">
+                <h2>⭐ Lo que dicen nuestros clientes</h2>
+                <p>Más de 100 familias han confiado en nosotros en Torreón</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div class="testimonial-text">
+                        "Excelente servicio, me entregaron los planos antes de lo esperado y con muy buena calidad. Muy recomendados."
+                    </div>
+                    <div class="testimonial-name">- Carlos M. (Torreón)</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div class="testimonial-text">
+                        "Me ayudaron a diseñar mi casa soñada con un presupuesto ajustado. Los renders 3D me encantaron."
+                    </div>
+                    <div class="testimonial-name">- Laura G. (Gómez Palacio)</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div class="testimonial-text">
+                        "Rápidos, profesionales y con muy buenos precios. Sin duda volveré a contratarlos."
+                    </div>
+                    <div class="testimonial-name">- Roberto V. (Lerdo)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
         <div class="container">
             <div class="footer-content">
                 <div class="footer-col">
-                    <h3>Magali Juárez</h3>
-                    <p><strong>Ingeniero Civil</strong> especializada en análisis de costos, presupuestos y administración de obra. Con experiencia en licitaciones, manejo de personal y control de proyectos de construcción en Torreón, Coahuila.</p>
-                    
-                    <div class="social-links">
-                        <a href="#" aria-label="LinkedIn de Magali Juárez"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#" aria-label="Twitter de Magali Juárez"><i class="fab fa-twitter"></i></a>
-                        <a href="#" aria-label="Instagram de Magali Juárez"><i class="fab fa-instagram"></i></a>
-                    </div>
+                    <h3>PlanoPro</h3>
+                    <p>Diseño de planos profesionales en Torreón y toda la Comarca Lagunera. Calidad y precio justo.</p>
                 </div>
-                
+                <div class="footer-col">
+                    <h3>Enlaces</h3>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#tipos">Tipos de planos</a></li>
+                        <li><a href="#precios">Precios</a></li>
+                        <li><a href="#portafolio">Portafolio</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
                 <div class="footer-col">
                     <h3>Contacto</h3>
-                    <div class="contact-info">
-                        <p>
-                            <i class="fas fa-phone"></i>
-                            <span>871 296 4656<br>871 118 7807</span>
-                        </p>
-                        <p>
-                            <i class="fas fa-envelope"></i>
-                            <span>nataliajuarez71@gmail.com</span>
-                        </p>
-                        <p>
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>Calle segunda de caleras #90<br>col. cerro de la Cruz<br>Torreón, Coahuila</span>
-                        </p>
-                    </div>
-                </div>
-                
-                <div class="footer-col">
-                    <h3>Servicios</h3>
-                    <ul class="services-list">
-                        <li>Análisis de Costos de Construcción</li>
-                        <li>Presupuestos de Obra</li>
-                        <li>Administración de Proyectos</li>
-                        <li>Asesoría en Licitaciones</li>
-                        <li>Control y Supervisión de Obra</li>
-                        <li>Planos y Documentación Técnica</li>
+                    <ul>
+                        <li><i class="fab fa-whatsapp"></i> +52 871 234 5678</li>
+                        <li><i class="fas fa-envelope"></i> contacto@planopro.mx</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Torreón, Coahuila</li>
                     </ul>
                 </div>
             </div>
-            
             <div class="copyright">
-                <p>&copy; <span id="currentYear"></span> Magali Natalia Juárez Domínguez - Ingeniero Civil. Todos los derechos reservados.</p>
-                <p style="font-size: 0.85rem; margin-top: 10px;">Especialista en análisis de costos y presupuestos de obra en Torreón, Coahuila y la Comarca Lagunera.</p>
+                <p>&copy; 2024 PlanoPro - Diseño de planos en Torreón. Todos los derechos reservados.</p>
             </div>
         </div>
     </footer>
 
-    <!-- WhatsApp Float Button -->
-    <a href="https://wa.me/528712964656?text=Hola%20Magali,%20vi%20tu%20portafolio%20y%20me%20interesa%20tu%20servicio%20de%20ingeniería%20civil" 
-       class="whatsapp-float" 
-       target="_blank" 
-       rel="noopener noreferrer"
-       aria-label="Contactar por WhatsApp">
-        <i class="fab fa-whatsapp"></i>
-    </a>
-
     <script>
-        // Mobile menu toggle
-        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-        const navLinks = document.getElementById('navLinks');
-        
-        mobileMenuBtn.addEventListener('click', () => {
-            const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
-            mobileMenuBtn.setAttribute('aria-expanded', !isExpanded);
-            navLinks.classList.toggle('active');
-            mobileMenuBtn.innerHTML = navLinks.classList.contains('active') 
-                ? '<i class="fas fa-times"></i>' 
-                : '<i class="fas fa-bars"></i>';
-            
-            // Toggle body scroll when menu is open
-            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
-        });
-        
-        // Close mobile menu when clicking a link
-        document.querySelectorAll('.nav-links a').forEach(link => {
-            link.addEventListener('click', () => {
-                navLinks.classList.remove('active');
-                mobileMenuBtn.setAttribute('aria-expanded', 'false');
-                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
-                document.body.style.overflow = '';
-            });
-        });
-        
-        // Smooth scroll for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                if(this.getAttribute('href') === '#') return;
-                
-                e.preventDefault();
-                const targetId = this.getAttribute('href');
-                const targetElement = document.querySelector(targetId);
-                
-                if(targetElement) {
-                    window.scrollTo({
-                        top: targetElement.offsetTop - 100,
-                        behavior: 'smooth'
-                    });
-                    
-                    // Update URL without page reload
-                    history.pushState(null, null, targetId);
-                }
-            });
-        });
-        
         // Header scroll effect
-        const header = document.getElementById('header');
-        window.addEventListener('scroll', () => {
-            if(window.scrollY > 50) {
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 100) {
                 header.classList.add('scrolled');
             } else {
                 header.classList.remove('scrolled');
             }
         });
-        
-        // Lazy loading images
-        document.addEventListener('DOMContentLoaded', function() {
-            const lazyImages = document.querySelectorAll('.lazy-load');
-            
-            const imageObserver = new IntersectionObserver((entries, observer) => {
-                entries.forEach(entry => {
-                    if(entry.isIntersecting) {
-                        const img = entry.target;
-                        img.classList.add('loaded');
-                        observer.unobserve(img);
-                    }
+
+        // FAQ accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const isActive = question.classList.contains('active');
+                
+                document.querySelectorAll('.faq-question').forEach(q => {
+                    q.classList.remove('active');
+                    q.nextElementSibling.classList.remove('show');
                 });
-            });
-            
-            lazyImages.forEach(img => imageObserver.observe(img));
-        });
-        
-        // Set current year in footer
-        document.getElementById('currentYear').textContent = new Date().getFullYear();
-        
-        // Track CTA clicks
-        document.querySelectorAll('.btn, .whatsapp-float').forEach(button => {
-            button.addEventListener('click', function() {
-                console.log('CTA clickeado:', this.textContent || 'WhatsApp');
-                // Aquí podrías integrar Google Analytics
-            });
-        });
-        
-        // Animation on scroll (simple implementation)
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-        
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if(entry.isIntersecting) {
-                    entry.target.style.opacity = '1';
-                    entry.target.style.transform = 'translateY(0)';
+                
+                if (!isActive) {
+                    question.classList.add('active');
+                    answer.classList.add('show');
                 }
             });
-        }, observerOptions);
-        
-        // Observe elements for animation
-        document.querySelectorAll('.service-card, .card, .experience-item').forEach(el => {
-            el.style.opacity = '0';
-            el.style.transform = 'translateY(20px)';
-            el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
-            observer.observe(el);
+        });
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
         });
     </script>
 </body>
